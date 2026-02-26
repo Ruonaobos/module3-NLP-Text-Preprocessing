@@ -75,19 +75,19 @@ module3-NLP-Text-Preprocessing/
 
 ## ▶️ How to Run
 
-# 1. Clone or download the project
-# cd into the project folder
+### 1. Clone or download the project
+###cd into the project folder
 
-# 2. (Strongly recommended) Create virtual environment
+### 2. (Strongly recommended) Create virtual environment
 python -m venv venv
 source venv/bin/activate          # Linux / macOS
-# or
+### or
 venv\Scripts\activate             # Windows
 
-# 3. Install dependencies
+### 3. Install dependencies
 pip install -r requirements.txt
 
-# 4. Run the script (first run will download ~50–80 MB of NLTK data)
+### 4. Run the script (first run will download ~50–80 MB of NLTK data)
 python src/preprocessing.py
 
 ## Important notes
